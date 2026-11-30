@@ -3,7 +3,7 @@ import { NextResponse } from 'next/server';
 export const dynamic = 'force-dynamic';
 
 function getGasUrl() {
-  return (process.env.GAS_API_URL || '').trim();
+  return (process.env.GAS_API_URL || 'https://script.google.com/macros/s/AKfycbxhtfbx074loGtj3eKE2jS8t8bMuIi-PtNRf6kx2lQnnGk6btgcmOauU0LkgHJHb5myNQ/exec').trim();
 }
 
 async function safeParseJson(response) {
